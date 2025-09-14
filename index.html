@@ -44,55 +44,50 @@
       </form>
     </section> <!-- Pergunta 2-->
     <section>
-      <h2>3. Crie uma senha forte se inspirando em Overwatch. <h3>Utilize pelo menos um nome de herói, um símbolo e um ultimate</h3></h2>
+      <h2>3. Em qual ano foi lançado o jogo Overwatch 2?</h2>
       <form>
-        <input type="password" id="p3" name="pergunta3" placeholder="Digite sua resposta aqui">
+        <input type="date" id="p3" name="pergunta3">
       </form>
     </section> <!-- Pergunta 3-->
     <section>
-      <h2>4. Em qual ano foi lançado o jogo Overwatch 2?</h2>
+      <h2>4. Quais desses herois são heróis da categoria suporte atualmente?</h2>
       <form>
-        <input type="date" id="p4" name="pergunta4">
+        <input type="checkbox" id="p4a" name="pergunta4" value="Ana">
+        <label for="p4a">Ana</label>
+        <br>
+        <input type="checkbox" id="p4b" name="pergunta4" value="Symmetra">
+        <label for="p4b">Symmetra</label>
+        <br>
+        <input type="checkbox" id="p4c" name="pergunta4" value="Lucio">
+        <label for="p4c">Lucio</label>
+        <br>
+        <input type="checkbox" id="p4d" name="pergunta4" value="Bastion">
+        <label for="p4d">Bastion</label>
+        <br>
+        <input type="checkbox" id="p4e" name="pergunta4" value="Ashe">
+        <label for="p4e">Ashe</label>
       </form>
     </section> <!-- Pergunta 4-->
     <section>
-      <h2>5. Quais desses herois são heróis da categoria suporte atualmente?</h2>
+      <h2>5. Qual herói é conhecido por suas habilidades de manipulação do tempo?</h2>
       <form>
-        <input type="checkbox" id="p5a" name="pergunta5" value="Ana">
-        <label for="p5a">Ana</label>
+        <input type="radio" value="Tracer" id="p5a" name="pergunta5"> 
+        <label for="p5a">Tracer</label>
         <br>
-        <input type="checkbox" id="p5b" name="pergunta5" value="Symmetra">
-        <label for="p5b">Symmetra</label>
+        <input type="radio" value="Genji" id="p5b" name="pergunta5">   
+        <label for="p5b">Genji</label>
         <br>
-        <input type="checkbox" id="p5c" name="pergunta5" value="Lucio">
-        <label for="p5c">Lucio</label>
+        <input type="radio" value="D.va" id="p5c" name="pergunta5">   
+        <label for="p5c">D.va</label>
         <br>
-        <input type="checkbox" id="p5d" name="pergunta5" value="Bastion">
-        <label for="p5d">Bastion</label>
-        <br>
-        <input type="checkbox" id="p5e" name="pergunta5" value="Ashe">
-        <label for="p5e">Ashe</label>
-      </form>
+        <input type="radio" value="Orisa" id="p5d" name="pergunta5"> 
+        <label for="p5d">Orisa</label>
+      </form> 
     </section> <!-- Pergunta 5-->
     <section>
-      <h2>6. Qual herói é conhecido por suas habilidades de manipulação do tempo?</h2>
+    <h2>6. Selecione o mapa onde ocorre o modo de jogo “Escolta” e é inspirado em uma cidade do México</h2>
       <form>
-        <input type="radio" value="Tracer" id="p6a" name="pergunta6"> 
-        <label for="p6a">Tracer</label>
-        <br>
-        <input type="radio" value="Genji" id="p6b" name="pergunta6">   
-        <label for="p6b">Genji</label>
-        <br>
-        <input type="radio" value="D.va" id="p6c" name="pergunta6">   
-        <label for="p6c">D.va</label>
-        <br>
-        <input type="radio" value="Orisa" id="p6d" name="pergunta6"> 
-        <label for="p6d">Orisa</label>
-    </section> <!-- Pergunta 6-->
-    <section>
-    <h2>7. Selecione o mapa onde ocorre o modo de jogo “Escolta” e é inspirado em uma cidade do México</h2>
-      <form>
-        <select name="pergunta7" id="p7">
+        <select name="pergunta6" id="p6">
           <option value="Havana">Havana</option>
           <option value="El Dorado">El Dorado</option>
           <option value="Rialto">Rialto</option>
@@ -101,13 +96,98 @@
           <option value="Numbani">Numbani</option>
         </select>
       </form>
-    </section> <!-- Pergunta 7-->
+    </section> <!-- Pergunta 6-->
     <section>
-      <h2>8. A qual herói pertence o spray abaixo?</h2>
-      <img src="https://static.wikia.nocookie.net/overwatch_gamepedia/images/8/86/Spray_Pharah_Ana.png/revision/latest?cb=20160906023227" alt="Pharah Ana spray" width="200">
-    </section> <!-- Pergunta 8-->
+      <h2>7. A qual herói pertence o spray abaixo?</h2>
+      <figure>
+        <img src="Spray_Pharah_Ana.png" alt="Spray de Herói" width="250px">
+        <figurecaption>Figura 1: Spray de Herói do Jogo Overwatch</figurecaption>
+      </figure>
+      <form>
+        <input type="radio" value="Ana" id="p7a" name="pergunta7"> 
+        <label for="p7a">Ana</label>
+
+        <input type="radio" value="Orisa" id="p7b" name="pergunta7">   
+        <label for="p8b">Orisa</label>
+    
+        <input type="radio" value="Pharah" id="p7c" name="pergunta7">   
+        <label for="p7c">Pharah</label>
+     
+        <input type="radio" value="Rainha Junker" id="p7d" name="pergunta7"> 
+        <label for="p7d">Rainha Junker</label>
+      </form>
+    </section> <!-- Pergunta 7-->
+
+    <section>
+      <h2>Tabela de Pontuação</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Pontuação</th>
+            <th>Avaliação</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>0-2</td>
+          <td>Você acabou de baixar o jogo, ainda tem muito a aprender!</td> 
+        </tr> <!--Linha 1-->
+        <tr>
+          <td>3-4</td>
+          <td>Você está começando a adentrar o universo de Overwatch, continue assim!</td>
+        </tr> <!--Linha 2-->
+        <tr>
+          <td>5-6</td>
+          <td>Você conhece mais sobre Overwatch do que a maioria dos jogadores, meus parabéns!</td>
+        </tr> <!--Linha 3-->
+        <tr>
+          <td>7</td>
+          <td>Uau, você é um verdadeiro fã de Overwatch, será que não está na hora de ver o sol?</td>
+        </tr> <!--Linha 4-->
+        </tbody>
+      </table>
+    </section> <!-- Tabela de Pontuação-->
+
+    <section>
+      <h2>Verifique suas Respostas!</h2>
+      <details>
+        <summary>Clique aqui para verificar as respostas do quiz!</summary>
+      <ol>
+        <li>Blizzard Entertainment</li>
+        <li>Rodovia</li>
+        <li>04/10/2022</li>
+        <li>Ana, Lucio</li>
+        <li>Tracer</li>
+        <li>El Dorado</li>
+        <li>Pharah</li>
+      </ol>
+      </details>
+    </section> <!--Lista de Respostas-->
+
+    <section>
+      <h2>Seu feedback é muito importante!</h2>
+      <form>
+        <fieldset>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome aqui">
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Digite seu email aqui">
+        <br>
+        <label for="Feedback">Feedback:</label>
+          <br>
+        <textarea id="Feedback" name="Feedback" rows="4" cols="50" placeholder="Deixe seus comentários aqui!"></textarea>
+          <br>
+          <button onclick="alert('Obrigado pelo seu feedback!')">Envie seu feedback</button>
+        </fieldset>
+      </form>
+    </section><!--Feedback-->
+    
   </main>
-  <footer></footer>
+  <footer>
+    <p>Quiz sobre Overwatch. Desenvolvido por Isabella Amorim</p>
+    <p>Para me conhecer <a href="https://www.instagram.com/aamorimisabella/" target="_blank">clique aqui</a></p>
+  </footer>
   <script src="script.js"></script>
 </body>
 
